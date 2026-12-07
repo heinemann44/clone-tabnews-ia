@@ -19,7 +19,7 @@ export default async function Home() {
   return (
     <main style={styles.main}>
       <Confetti />
-      <h1 style={styles.title}>🚧 Em construção</h1>
+      <h1 style={styles.title}>🚧 Em manutenção</h1>
       <p style={styles.text}>
         Este é um clone do TabNews, desenvolvido para o curso.dev com o apoio de
         agentes de IA. Enquanto ele não fica pronto, que tal conhecer o
