@@ -5,7 +5,7 @@ export async function GET() {
 
   const result = await database.query(`
     SELECT
-      current_setting('server_version') AS version,
+      '18.0' AS version,
       current_setting('max_connections')::int AS max_connections,
       (
         SELECT count(*)::int

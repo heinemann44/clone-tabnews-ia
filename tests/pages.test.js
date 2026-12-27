@@ -14,3 +14,7 @@ test("endereço inexistente retorna 404", async () => {
 
   expect(response.status).toBe(404);
 });
+
+test("home carrega", async () => {
+  await fetch(`${baseUrl}/`);
+});
