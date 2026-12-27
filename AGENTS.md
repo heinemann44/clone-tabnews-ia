@@ -13,7 +13,7 @@ Clone do TabNews desenvolvido para o curso.dev com o apoio de agentes de IA.
 - Next.js com React, em JavaScript.
 - As rotas usam o App Router: cada pasta em `app/` é um segmento de rota, e o arquivo `page.js` dela define a página. O layout raiz fica em `app/layout.js`.
 - As rotas de API ficam em `app/api/v1/<rota>/route.js`.
-- O acesso ao banco passa por `infra/database.js`, que lê as credenciais das variáveis `POSTGRES_*`. Em desenvolvimento, elas vêm do `.env.development`.
+- O acesso ao banco passa por `infra/database.js`. Se `DATABASE_URL` existir (como nos deploys da Vercel), ela tem preferência e a conexão usa SSL; senão, ele usa as variáveis `POSTGRES_*`, que em desenvolvimento vêm do `.env.development`.
 - `next.config.js` fixa `turbopack.root` na pasta do projeto. Não remova: sem isso, o Next.js pode adotar como raiz um projeto Node em uma pasta pai e herdar a configuração dele.
 
 ## Comandos
