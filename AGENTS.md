@@ -36,6 +36,7 @@ Clone do TabNews desenvolvido para o curso.dev com o apoio de agentes de IA.
 
 ## Fluxo de trabalho
 
+- Siga o GitHub Flow: crie cada branch a partir da `main` atualizada (`git checkout main && git pull`), abra um PR para a `main` e, depois do merge, apague a branch local e a remota.
 - Antes de concluir uma alteração, rode `npm run build` e confira o resultado em `npm run dev`.
 - Instale dependências com versão exata e mantenha o `package-lock.json` versionado.
 - Rode `npm audit` ao mudar dependências e informe qualquer vulnerabilidade encontrada.
