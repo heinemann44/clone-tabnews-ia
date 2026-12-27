@@ -7,6 +7,9 @@ const nextBin = createRequire(import.meta.url).resolve("next/dist/bin/next");
 
 // Sobe o build de produção antes dos testes e o desliga ao final.
 export default async function setup({ provide }) {
+  // O `next start` roda em modo produção e não lê o .env.development sozinho.
+  process.loadEnvFile(".env.development");
+
   const server = spawn(process.execPath, [nextBin, "start", "-p", PORT], {
     stdio: ["ignore", "ignore", "pipe"],
   });
